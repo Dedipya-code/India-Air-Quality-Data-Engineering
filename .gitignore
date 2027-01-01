@@ -1,0 +1,33 @@
+
+# Python virtual environment
+.venv/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+airflow/.env
+
+# Python cache and testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded and processed data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Airflow runtime files
+airflow/logs/
+airflow/config/
+airflow/plugins/__pycache__/
+
+# Docker
+*.log
+
+# Editor and operating system files
+.vscode/
+Thumbs.db
+.DS_Store
